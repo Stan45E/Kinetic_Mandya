@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#101114" />
+    <meta name="description" content="Meet the Kinetic DX, reborn as an electric icon. Explore the range, discover the technology and book a test ride." />
+    <title>Kinetic DX – Now Electric</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#home">KINETIC</a>
+      <nav id="nav"></nav>
+      <div class="dots" id="dots" role="group" aria-label="Site colour"></div>
+      <select class="ib" id="city" aria-label="Your city">
+        <option>Mandya</option>
+      </select>
+      <button
+        class="ib"
+        aria-label="Open cart"
+        onclick="location.hash = 'merch'"
+      >
+        Cart (<span id="cc">0</span>)
+      </button>
+      <a class="btn head-cta" href="#test-ride" style="padding: 8px 18px">Enquire now</a>
+      <button
+        class="ib ham"
+        aria-label="Menu"
+        onclick="document.getElementById('nav').classList.toggle('open')"
+      >
+        Menu
+      </button>
+    </header>
+    <main id="app"></main>
+    <div class="modal" id="jm" hidden></div>
+    <a class="btn fab" href="#test-ride">Book test ride</a>
+    <footer>
+      <div class="wrap">
+        <div>
+          <div class="logo" style="color: #fff">KINETIC</div>
+          <p>The legend is reborn.<br />Kinetic DX, now electric.</p>
+        </div>
+        <div>
+          <b>Explore</b><a href="#models">Models</a
+          ><a href="#tech">Technology</a><a href="#game">Ride the legend</a
+          ><a href="#buy">Buy</a>
+        </div>
+        <div>
+          <b>More</b><a href="#merch">Merch</a
+          ><a href="#community">I AM KINETIC</a><a href="#dealers">Dealers</a
+          ><a href="#legacy">Legacy</a>
+        </div>
+        <div>
+          <b>Talk to us</b><a href="tel:8600096800">86000 96800</a
+          ><a href="https://www.kineticev.in">www.kineticev.in</a>
+        </div>
+        <p class="small" style="flex-basis: 100%; color: #a3abcf">
+          Specifications, features and colours are subject to change without
+          notice. Images are illustrative; actual range may vary. Design
+          prototype built from the Kinetic DX brochure.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
