@@ -215,7 +215,7 @@ const pages = {
   },
   dealers() {
     const c = city();
-    return `<div class="wrap"><h2>Dealers in ${c}</h2><p>Sample locations. Replace with your real dealer list.</p><div class="grid">${(DEAL[c] || []).map((d) => `<div class="card"><h3>${d}</h3><p>Kinetic EV, ${d}, ${c}</p><a class="btn alt" href="#test-ride">Test ride here</a></div>`).join("")}</div><p>Or call <a href="tel:8600096800"><b>86000 96800</b></a>.</p></div>`;
+    return `<div class="wrap"><h2>Dealers in ${c}</h2><p>Sub Dealers near you....Coming soon!!</p><div class="grid">${(DEAL[c] || []).map((d) => `<div class="card"><h3>${d}</h3><p>Kinetic EV, ${d}, ${c}</p><a class="btn alt" href="#test-ride">Test ride here</a></div>`).join("")}</div><p>For sub dealer enquiry call us <a href="tel:+91 6363274283"><b>+91 6363274283</b></a>.</p></div>`;
   },
   legacy() {
     return `<div class="wrap"><h2>The legend</h2><img src="${IMG.legacy}" alt="The legend is reborn" style="margin:20px 0;width:100%"><div class="split"><div><p>In 1984 the Kinetic DX rolled out in white with a red and blue stripe and a spare wheel on the back. It became part of how India got around.</p><p>The new DX keeps that face. It won the Viewers’ Choice EV Scooter of the Year at the Times Drive Auto Summit and Awards.</p></div><div class="card r"><div class="plate">KINETIC DX 1984</div><div class="stripe"></div></div></div>
